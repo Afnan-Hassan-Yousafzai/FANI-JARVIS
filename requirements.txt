@@ -1,0 +1,11 @@
+# AI Engine & Local LLM
+ollama==0.4.0
+
+# Data Validation & Schemas (Crucial for Tool Calling and Agent validation)
+pydantic
+
+# Database (SQLite built-in hai, SQLAlchemy future-proofing aur ORM ke liye)
+SQLAlchemy
+
+# Future: PyQt6/PySide6 for UI (Optional right now, install later if you want)
+# PySide6==6.7.0
