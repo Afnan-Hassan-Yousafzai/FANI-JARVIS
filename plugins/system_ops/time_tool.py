@@ -1,4 +1,4 @@
-import datetime
+from datetime import datetime
 import asyncio
 from core.interfaces.i_plugin import IPlugin
 
@@ -26,8 +26,8 @@ class TimePlugin(IPlugin):
             }
         }
 
-    async def execute(self, **kwargs) -> str:
-        now = datetime.datetime.now()
-        # Simulated small delay to mimic async operations
-        await asyncio.sleep(0.1) 
-        return f"System Date & Time: {now.strftime('%Y-%m-%d %I:%M:%S %p')}"
+  
+
+def execute():
+    # FIX: datetime.now() hamesha live system time deta hai
+    return f"Current date and time is {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}"

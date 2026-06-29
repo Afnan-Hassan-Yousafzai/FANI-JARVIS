@@ -8,4 +8,13 @@ pydantic
 SQLAlchemy
 
 # Future: PyQt6/PySide6 for UI (Optional right now, install later if you want)
-# PySide6==6.7.0
+PySide6
+PyQt6
+
+# Speech Recognition and Text-to-Speech
+SpeechRecognition
+pyaudio
+edge-tts
+pygame-ce
+pywin32 
+pyautogui
